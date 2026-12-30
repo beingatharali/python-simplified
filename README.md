@@ -1,6 +1,4 @@
 # python-simplified
-🐍 Python Doubt Notes by AThar Ali — har Python doubt ka simple, interview-ready jawab: easy Hinglish notes, comparison tables, code examples aur interview traps. List, Tuple, Set se lekar Django, Flask aur automation tak, seekhne ka roz ka safar. 🚀
-
 # 🐍 Learn Python with AThar
 
 Main **AThar Ali** hoon, aur ye repo meri Python seekhne ki journey hai — basics se shuru karke, ek ek topic samajh kar, practice karke aage badh raha hoon.
