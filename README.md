@@ -1,9 +1,6 @@
 # python-simplified
 # 🐍 Learn Python with AThar
 
-!!!IMPORTANT TIP !!!
-**(If using Mobile) - Download pdf to explore full notes** 
-
 Main **AThar Ali** hoon, aur ye repo meri Python seekhne ki journey hai — basics se shuru karke, ek ek topic samajh kar, practice karke aage badh raha hoon.
 
 ## 🎯 Focus
